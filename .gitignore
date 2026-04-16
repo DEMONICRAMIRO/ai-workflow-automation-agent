@@ -1,0 +1,70 @@
+# ============================================================
+# AI Workflow Automation Agent — .gitignore
+# ============================================================
+
+# ── Python ──────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+*.whl
+.Python
+
+# ── Virtual environments ───────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+
+# ── IDE / Editor ───────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# ── Environment variables & secrets ────────────────────────
+.env
+.env.*
+!.env.example
+backend/.env
+backend/credentials.json
+
+# ── Node / Frontend ────────────────────────────────────────
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.cache/
+*.tsbuildinfo
+
+# ── OS files ───────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.lnk
+
+# ── Uploads (user data, not committed) ─────────────────────
+uploads/
+backend/uploads/
+
+# ── Database / Alembic ─────────────────────────────────────
+*.db
+*.sqlite3
+alembic/versions/*.pyc
+
+# ── Logs ───────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Misc ───────────────────────────────────────────────────
+.gemini/
+*.bak
+*.tmp

@@ -1,0 +1,10 @@
+{
+  "name": "AI Workflow Agent",
+  "short_name": "AI Agent",
+  "description": "Conversational AI agent that translates natural language commands into multi-step workflow executions.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#030712",
+  "theme_color": "#6366f1",
+  "icons": []
+}
